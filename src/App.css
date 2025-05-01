@@ -1,0 +1,79 @@
+*, body, .root {
+  margin: 0;
+  padding: 0;
+}
+.root{
+  box-sizing: border-box;
+  background-color: rgb(213, 210, 206);
+  color: rgb(58, 60, 62);
+}
+
+
+.title {
+  text-align: center;
+  font-weight: bolder;
+  padding: 1rem;
+  margin-bottom: 2rem; 
+}
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width:80%;
+  text-align: center;
+  margin:auto;
+  
+ 
+}
+main {
+  display: flex;
+  justify-content: center;
+  min-height: 50vh;
+  width:80%;
+  text-align: center;
+  margin:auto;
+  gap:2rem;
+}
+main > * {
+  background-color: rgb(244, 241, 237);
+  width:100%;
+  padding: 1rem;
+  border-radius: 8px; 
+}
+.addTodo{
+  width: 80%;
+  padding: 1rem;
+  border-radius: 8px;
+  border:.1rem solid black;
+  font:inherit;
+  font-weight: bolder;
+}
+.btn{
+  width: 8rem;
+  height:3rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border:.1rem solid black;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  font:inherit;
+  font-weight: bolder;
+}
+@media screen and (max-width: 600px) {
+  main {
+    flex-direction: column;
+    width:100%;
+    min-height: 20vh;
+    margin-top:1rem;
+  }
+  .addTodo{
+    padding: 1rem;
+    border-radius: 8px;
+    border:.1rem solid black;
+    margin-bottom: .1rem;
+    
+  }
+  
+}
+
+
