@@ -1,7 +1,7 @@
 import "./App.css";
 import { useState, useEffect } from "react";
-import Todolist from "./components/todolist";
-import Donelist from "./components/donelist";
+import Todolist from "./components/Todolist";
+import Donelist from "./components/Donelist";
 import Addtodo from "./components/Addtodo";
 
 function App() {
